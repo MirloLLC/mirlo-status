@@ -1,7 +1,7 @@
 url: https://flows.mirlo.com/ready
-status: down
-code: 503
-responseTime: 107
-lastUpdated: 2026-12-01T12:48:41.618Z
+status: up
+code: 200
+responseTime: 216
+lastUpdated: 2026-12-01T13:15:01.543Z
 startTime: 2026-11-20T19:00:02.801Z
 generator: Upptime <https://github.com/upptime/upptime>
