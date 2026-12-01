@@ -132,18 +132,19 @@
     "url": "https://flows.mirlo.com/ready",
     "icon": "https://icons.duckduckgo.com/ip3/flows.mirlo.com.ico",
     "slug": "flujos",
-    "status": "up",
+    "status": "down",
     "uptime": "99.63%",
-    "uptimeDay": "98.81%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.44%",
     "uptimeMonth": "99.63%",
     "uptimeYear": "99.63%",
-    "time": 175,
-    "timeDay": 132,
-    "timeWeek": 141,
-    "timeMonth": 175,
-    "timeYear": 175,
+    "time": 171,
+    "timeDay": 125,
+    "timeWeek": 137,
+    "timeMonth": 171,
+    "timeYear": 171,
     "dailyMinutesDown": {
+      "2026-12-01": 0,
       "2026-11-30": 57
     }
   },
@@ -153,19 +154,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/crm.mirlo.com.ico",
     "slug": "crm",
     "status": "up",
-    "uptime": "99.93%",
-    "uptimeDay": "99.22%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.93%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 212,
     "timeDay": 278,
     "timeWeek": 197,
     "timeMonth": 212,
     "timeYear": 212,
-    "dailyMinutesDown": {
-      "2026-12-01": 11
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Meetings",
