@@ -1,7 +1,7 @@
 url: https://auth.mirlo.com/realms/mirlo-internal/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 397
-lastUpdated: 2026-12-04T23:08:21.926Z
+responseTime: 227
+lastUpdated: 2026-12-05T23:07:50.155Z
 startTime: 2026-11-20T18:59:58.498Z
 generator: Upptime <https://github.com/upptime/upptime>
