@@ -37,17 +37,19 @@ sites:
   - name: Meetings
     url: https://meeting.mirlo.com/ready
     tags: [modulos]
-  - name: Agentes de llamadas
-    url: https://outbound.mirlo.com
-    tags: [modulos]
 
   # Proveedores de los que dependen los módulos. Si uno se cae, el síntoma
   # aparece en Mirlo pero la causa está acá.
   - name: Twilio
     url: https://status.twilio.com/api/v2/status.json
+    # Su API de estado contesta 200 aunque el servicio esté caído: el estado
+    # real viaja en el body. Sin esto el proveedor queda en verde permanente.
+    __dangerous__body_degraded_if_text_missing: '"indicator":"none"'
     tags: [proveedores]
   - name: OpenAI
     url: https://status.openai.com/api/v2/summary.json
+    # Mismo caso que Twilio: 200 siempre, el estado está en el body.
+    __dangerous__body_degraded_if_text_missing: '"indicator":"none"'
     tags: [proveedores]
   - name: ElevenLabs
     url: https://api.elevenlabs.io/v1/voices
